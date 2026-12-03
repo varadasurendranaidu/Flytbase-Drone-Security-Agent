@@ -103,7 +103,23 @@ All 6 tests pass (about 0.04 s): replay twice leaves 12 frames and 1 alert; "tru
 the inclusive range 09:00:20-09:00:30 returns frames 3 and 4; three sightings count as two visits;
 frames 4-5 (pass-through) give no alert; the longer stay gives exactly one alert at 09:01:40 IST,
 Main gate, 30 s, evidence frames 8, 9, 10.
+### Actual unit test execution on macOS
+'''
+test_inclusive_time_range_returns_frames_3_and_4 (test_replay.ReplayTests.test_inclusive_time_range_returns_frames_3_and_4) ... ok
+test_longer_stay_produces_exactly_one_alert_with_expected_details (test_replay.ReplayTests.test_longer_stay_produces_exactly_one_alert_with_expected_details) ... ok
+test_replay_twice_leaves_12_frames_and_one_alert (test_replay.ReplayTests.test_replay_twice_leaves_12_frames_and_one_alert) ... ok
+test_short_pass_through_frames_4_and_5_produces_no_alert (test_replay.ReplayTests.test_short_pass_through_frames_4_and_5_produces_no_alert) ... ok
+test_three_truck_sightings_count_as_two_visits (test_replay.ReplayTests.test_three_truck_sightings_count_as_two_visits) ... ok
+test_truck_search_returns_frames_1_2_7 (test_replay.ReplayTests.test_truck_search_returns_frames_1_2_7) ... ok
 
+----------------------------------------------------------------------
+Ran 6 tests in 0.011s
+
+OK
+'''
+
+Python version : 3.13.9
+Test Execution output : 
 Benchmark (10,000 simulated frames, 5 runs, fresh temporary database each run, from the verified run):
 
 | Measure | Result |
