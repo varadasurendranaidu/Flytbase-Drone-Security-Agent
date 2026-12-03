@@ -197,3 +197,38 @@ LangChain or BLIP in its sandbox (no network), which is why those items remain p
 - No dates in timestamps; one location (the main gate) drives the rules.
 - Possible improvements: caption-to-rules bridge, video summarisation, time-range questions for the agent,
   multi-day timestamps, and per-frame ingestion benchmarks.
+
+  macOS Execution Verification
+
+The prototype was executed on macOS using Python 3.13.9.
+
+* All 6 unit tests passed.
+* Successfully inserted 12 simulated drone frames.
+* Replay skipped all 12 duplicate frames.
+* Detected 2 truck visits across 3 sightings.
+* Generated one loitering alert lasting 30 seconds.
+* Successfully executed the four-question LangChain tool demo using Python-selected tool inputs.
+* Database integrity verified: Database unchanged: True.
+
+Benchmark Results
+
+* Simulated frames: 10,000
+* Benchmark runs: 5
+* Median replay time: 0.0096 seconds
+* Throughput: 1,036,686 frames/second
+* Indexed range query: 60 rows in 0.037 ms
+
+These measurements represent simulated batch replay performance, not live video processing speed.
+
+Vision AI Verification
+
+* Model: Salesforce/blip-image-captioning-base
+* Frames sampled: 4
+* Captions generated and stored: 4
+* Captions retrieved: 4
+* Duplicate captions skipped on replay: 4
+* Final database records: 4
+
+Limitations
+
+Model-driven agent execution was not performed because an Anthropic API key was unavailable. Vision caption accuracy requires comparison with the original video. The vision pipeline remains separate from the simulated security rules.
