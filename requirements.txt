@@ -1,0 +1,14 @@
+# main.py, test_replay.py and benchmark_replay.py need only the Python standard library.
+
+# Agent demo (agent_demo.py)
+langchain-core
+
+# Optional: model-driven mode in agent_demo.py (needs ANTHROPIC_API_KEY)
+# langchain-anthropic
+
+# Vision demo (vision_demo.py)
+opencv-python-headless
+transformers
+pillow
+# CPU build of PyTorch (install separately):
+#   pip install torch --index-url https://download.pytorch.org/whl/cpu
