@@ -236,7 +236,7 @@ SQLite storage, security alerts, agent Q&A,
 unit testing, performance benchmarking and
 BLIP vision caption generation.
 
-[Watch the complete demo with voiceover](https://drive.google.com/file/d/1C_FuhjwwMVypmfp4AT8y6KYwvmos2Xlo/view?usp=sharing)
+[Watch the complete demo with voiceover](https://drive.google.com/file/d/1yeyc0N0kDT9sKqUKHTsrVvF__y5Moys9/view?usp=sharing)
 
 Limitations
 
