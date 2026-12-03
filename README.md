@@ -229,6 +229,15 @@ Vision AI Verification
 * Duplicate captions skipped on replay: 4
 * Final database records: 4
 
+* ## Demo Video
+
+The demonstration includes drone frame replay,
+SQLite storage, security alerts, agent Q&A,
+unit testing, performance benchmarking and
+BLIP vision caption generation.
+
+[Watch the complete demo with voiceover](https://drive.google.com/file/d/1C_FuhjwwMVypmfp4AT8y6KYwvmos2Xlo/view?usp=sharing)
+
 Limitations
 
 Model-driven agent execution was not performed because an Anthropic API key was unavailable. Vision caption accuracy requires comparison with the original video. The vision pipeline remains separate from the simulated security rules.
